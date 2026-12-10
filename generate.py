@@ -120,7 +120,7 @@ def generate_playlist():
 
     if changed == 0:
         raise ValueError(
-            "SDTVLIVE INFO / KashurStb channel not found. "
+            "AMAIRA INFO / KashurStb channel not found. "
             "Check the source playlist."
         )
 
