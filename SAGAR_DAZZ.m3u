@@ -1,156 +1,165 @@
 #EXTM3U
 # SAGAR INFO
-#EXTINF:-1 tvg-name="SDTVLIVE" tvg-logo="https://raw.githubusercontent.com/Sagar878796/FANCODE/main/assets/sdtvlive.png" group-title="SCRIPT BY AMAIRA",SDTVLIVE
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Sagar878796/FANCODE/main/assets/sdtvlive.png" group-title="LIVE EVENTS" tvg-name="SDTVLIVE",SDTVLIVE
 https://df6d.short.gy/chuum
-#EXTINF:-1 tvg-name="BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f9bf351f-aab8-425f-9ec0-aca33440f11c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express
+#EXTINF:-1 tvg-name="BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f9bf351f-aab8-425f-9ec0-aca33440f11c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=73cc4a75455e515e04517b6e66ec955b:7d62d7343cbc9ea399efb5bd37b1c063
 https://ABDJGUDAAAAAAAAMLBOPEA6ZJ5O3R.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLdzGBhprGhZGA2pjbG91ZGZyb250AngoZmlkOjAxYTI1ZGU3LTA0ZTktNzVhNi04MGIwLWFiY2QyMjYzOGJhZRkBOKEFoQJ4IS9wbGF5YmFjay9tL3ZnYzFoaTl6bzAvdmdjMWhpOXpvMFgg1oXaZ0cUXwVIelUnDL2nYfZS8Wtj83D237KDXs_E2iU/CMH/f0e11f989be048448185d55c8623a5ff/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_fc5da3a5-598e-42d0-852c-a28df991fe22_us-east-1_cmh_dash_h264/playback/m/vgc1hi9zo0/vgc1hi9zo0/cenc.mpd?aws.sessionId=d9b13fbf-7753-40e0-b9e7-d98b1c188d9f
-#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Fastly Server)
+#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Amazon Server)
+#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 1)
+#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 2)
+#EXTINF:-1 tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA primevideo",Torrent vs. Sea Lions (Fastly Server)
+#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Torrent vs. Sea Lions (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA primevideo",Torrent vs. Sea Lions (Amazon Server)
+#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Torrent vs. Sea Lions (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA primevideo",Torrent vs. Sea Lions (Cloudfront Server 1)
+#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Torrent vs. Sea Lions (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="AMAIRA primevideo",Torrent vs. Sea Lions (Cloudfront Server 2)
+#EXTINF:-1 tvg-name="Torrent vs. Sea Lions (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2793edd7-e57d-40a0-bd72-d8f5a0163b13/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Torrent vs. Sea Lions (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad6e7091d1d36a16d5475bdb2d900888:8c67e6b1e4bcf1ee1f12167526ef2503
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/qy6usrjqzw/out/v1/48d0ffdc0c354fc8bf9b565c245d0f07/cenc.mpd
-#EXTINF:-1 tvg-name="Creator Poker Championship" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26472472-44f2-4315-b256-98e4fc340fba/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Creator Poker Championship
+#EXTINF:-1 tvg-name="Creator Poker Championship" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.26472472-44f2-4315-b256-98e4fc340fba/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Creator Poker Championship
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=72c30ce1b2f3afcb4bda73d25866c54f:d67e3b3dbe99e6693a56295e54d313e0
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLaSMBhprGd4MA2ZmYXN0bHkCeChmaWQ6MDFhMjVkMGItNjE1OS03NTc3LTg1OGMtZjM4Y2U4ZjExN2FjGQE4oQWhAngzL2htdWlhaDJ6d3Uvb3V0L3YxL2M2NmYyMzQ3MTU0MTQzNDRhMDUyY2YyOWYzOTAxNmNkWCDELXf3ctfFGt__f4x9xA1xUpNL7FYfjK3gsUEmICaA6g/CMH/f6038b88aa69447da4a3e793b671fb13/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_6336badc-8cb2-43b0-8106-8e7dfe05ae41_us-east-1_cmh_dash_h264/startover/clients/dash/manipulated-manifest-iad-prod/enc/hmuiah2zwu/out/v1/c66f234715414344a052cf29f39016cd/585540b9-ebe8-43bf-8932-7f570528ce46-cenc.mpd?aws.sessionId=33827bac-b70b-4480-a756-5ec668dd17d1
-#EXTINF:-1 tvg-name="Briar Cliff at Morningside University" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74240a2a-6a5d-4ce1-b449-8eec1161933a/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",Briar Cliff at Morningside University
+#EXTINF:-1 tvg-name="Briar Cliff at Morningside University" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.74240a2a-6a5d-4ce1-b449-8eec1161933a/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Briar Cliff at Morningside University
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b5cd8bdd8a0af6a119c959a7a7dccb0c:d6049fd58c23549e135381470531c01e
 https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLc69BhprGgg9A2ZmYXN0bHkCeChmaWQ6MDFhMjVkYjAtMmYzOS03MzNkLTgzNWYtM2ExNTEyNmIzZmRiGQE4oQWhAnghL3BsYXliYWNrL20vbXQ4OHEwdGlwYS9tdDg4cTB0aXBhWCDFb6Yp-AFx1Y0xP-ogv8raTY2ZMjd9hsxRMxIURpQa0A/IAD/e370bd8637be4a7f9f17c342c5128e01/v1/dash/791992545818/imdb_amagi_amzn1_dv_live_csid_dfc67893-3e45-41b8-b53e-a7604294737e_us-east-1_iad_dash_h264/playback/m/mt88q0tipa/mt88q0tipa/cenc.mpd?aws.sessionId=e4905938-aae1-477b-8f77-98a51ccb9867
-#EXTINF:-1 tvg-name="Dec 9 - UTR PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4c224109-9fe2-48d9-8b0a-05b056c055cc/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="AMAIRA primevideo",Dec 9 - UTR PTT Newport Beach
+#EXTINF:-1 tvg-name="Dec 9 - UTR PTT Newport Beach" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4c224109-9fe2-48d9-8b0a-05b056c055cc/4/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="LIVE EVENTS",Dec 9 - UTR PTT Newport Beach
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f7d0caed69ddb4616225fd904a0982cd:802a2f181f8a948b47159c1219bbe024
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLWxCBhprGaXCA2ZmYXN0bHkCeChmaWQ6MDFhMjVjMmYtODA3Mi03MTI4LTg2MzMtZGU0Njg0ODkwMGZmGQE4oQWhAngzL3dxeGh2aWxkeWgvb3V0L3YxL2U3YjU1MTBlNDEyOTRkMDhhZWFiNjk1Mjk2MjhmMjllWCDu_Ib6yHJQGmuV_FVMp_qHJUU725prtb--jgdvApCF6A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wqxhvildyh/out/v1/e7b5510e41294d08aeab69529628f29e/4b4f6821-c6fe-4e3d-a7b0-ef4e0ceef471-cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:12:32 PM 10-12-2026
+#LAST_UPDATE:01:02 PM 10-12-2026
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
 #UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="AMAIRA Prime Video Sports",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 PM 10-12-2026
+#LAST_UPDATE:01:02 PM 10-12-2026
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
 #UPCOMING_COUNT:19
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="AMAIRA Cricket",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="LIVE EVENTS",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-10 12:33:58 PM (BD Time)
-#  Live Channels Count: 12
+#  Last Updated: 2026-12-10 01:04:02 PM (BD Time)
+#  Live Channels Count: 15
 #=================================
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="AMAIRA Cricket", New Zealand Women Vs Bangladesh Women - HD QUALITY
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="LIVE EVENTS", New Zealand Women Vs Bangladesh Women - HD QUALITY
 https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914741~acl=/*~id=93769389734682261545305009573979~hmac=27f12ef22c73cc3cc70fe130348bc7ecb2f0c52bc95e8b7b4bf3811655d972f3
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="AMAIRA Cricket", New Zealand Women Vs Bangladesh Women - SonyLiv (Asia)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg" group-title="LIVE EVENTS", New Zealand Women Vs Bangladesh Women - SonyLiv (Asia)
 #EXTVLCOPT:http-referrer=https://www.sonyliv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1012/ENG/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - WILLOW FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - TNT1UK SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - TNT1UK SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - FANCODE FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - FANCODE FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - WILLOW ALT
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - WILLOW ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - EUROSPORT FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - EUROSPORT FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - LOW QUALITY (USE VPN)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - LOW QUALITY (USE VPN)
 #EXTVLCOPT:http-referrer=https://nadia01eo.tn76degree12ec3out.cfd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.7922.199 Mobile Safari/537.36
 http://193.47.62.41/hls/A333Q.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - TNT2UK SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - TNT2UK SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="AMAIRA Cricket", Australia Vs New Zealand - FANCODE1 FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="LIVE EVENTS", Australia Vs New Zealand - FANCODE1 FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Fleet%20Vs%20Ottawa%20Charge.jpg" group-title="AMAIRA Hockey", Boston Fleet Vs Ottawa Charge - TSN1 SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Fleet%20Vs%20Ottawa%20Charge.jpg" group-title="LIVE EVENTS", Boston Fleet Vs Ottawa Charge - TSN1 SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Fleet%20Vs%20Ottawa%20Charge.jpg" group-title="AMAIRA Hockey", Boston Fleet Vs Ottawa Charge - TSN5 SPORTS FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Fleet%20Vs%20Ottawa%20Charge.jpg" group-title="LIVE EVENTS", Boston Fleet Vs Ottawa Charge - TSN5 SPORTS FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTO%20Vs%20GOLF%20EVENTO.jpg" group-title="LIVE EVENTS", GOLF EVENTO Vs GOLF EVENTO - SKY GOLF FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTO%20Vs%20GOLF%20EVENTO.jpg" group-title="LIVE EVENTS", GOLF EVENTO Vs GOLF EVENTO - Golf Channel - HD
+https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg" group-title="LIVE EVENTS", South Africa Women Vs India Women - SKY CRICKET FHD
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
