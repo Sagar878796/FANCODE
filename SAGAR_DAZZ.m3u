@@ -1,14 +1,7 @@
 #EXTM3U
-#EXTINF: tvg-name="SDTVLIVE" -1 tvg-logo="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/assets/sdtvlive.png" group-title="SCRIPT BY AMAIRA",SDTVLIVE
+# SAGAR INFO
+#EXTINF:-1 tvg-name="SDTVLIVE" tvg-logo="https://raw.githubusercontent.com/Sagar878796/FANCODE/main/assets/sdtvlive.png" group-title="SCRIPT BY AMAIRA",SDTVLIVE
 https://df6d.short.gy/chuum
-#EXTM3U
-# Playlist Name  : primevideo
-# Developer      : MD ANAMUL HOQUE
-# Telegram       : https://t.me/ireentv
-# Website        : https://anamul.pages.dev
-# Channels Amount: 7
-# Live Count     : 7
-# Last Update    : 10:34 AM 10-12-2026 BST
 #EXTINF:-1 tvg-name="BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f9bf351f-aab8-425f-9ec0-aca33440f11c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="AMAIRA primevideo",BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -81,10 +74,8 @@ https://live-emt-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f7d0caed69ddb4616225fd904a0982cd:802a2f181f8a948b47159c1219bbe024
 https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWIimAWpwcmltZXZpZGVvBBprLWxCBhprGaXCA2ZmYXN0bHkCeChmaWQ6MDFhMjVjMmYtODA3Mi03MTI4LTg2MzMtZGU0Njg0ODkwMGZmGQE4oQWhAngzL3dxeGh2aWxkeWgvb3V0L3YxL2U3YjU1MTBlNDEyOTRkMDhhZWFiNjk1Mjk2MjhmMjllWCDu_Ib6yHJQGmuV_FVMp_qHJUU725prtb--jgdvApCF6A/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/wqxhvildyh/out/v1/e7b5510e41294d08aeab69529628f29e/4b4f6821-c6fe-4e3d-a7b0-ef4e0ceef471-cenc.mpd
-#EXTM3U
 #PLAYLIST:Prime Video Free Sports
 #LAST_UPDATE:12:32 PM 10-12-2026
-#TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:2
 #UPCOMING_COUNT:0
@@ -94,10 +85,8 @@ https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTM3U
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:12:32 PM 10-12-2026
-#TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:1
 #UPCOMING_COUNT:19
@@ -107,10 +96,8 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
-#EXTM3U
 #=================================
 #  Developed by: Monirul Islam
-#  Telegram: https://t.me/monirul_Islam_SM
 #  Telegram channel : https://t.me/sm_iptv_bd
 #  Last Updated: 2026-12-10 12:33:58 PM (BD Time)
 #  Live Channels Count: 12
