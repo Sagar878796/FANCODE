@@ -12,7 +12,7 @@ OUTPUT_FILE = "SAGAR_DAZZ.m3u"
 PLAYLIST_NAME = "SAGAR INFO"
 
 # Upload your logo to GitHub and put its raw URL here
-LOGO_URL = "https://raw.githubusercontent.com/Sagar878796/FANCODE/main/assets/sdtvlive.png"
+LOGO_URL = "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/th.webp"
 
 # ==========================================
 
@@ -97,8 +97,8 @@ def generate_playlist():
         if line.startswith("#EXTINF:"):
 
             if (
-                "AMARIA INFO" in line.upper()
-                or "KASHURSTB" in line.upper()
+                "SDTVLIVE INFO" in line.upper()
+                or "SDTVLIVE" in line.upper()
             ):
 
                 line = set_attribute(
@@ -120,7 +120,7 @@ def generate_playlist():
 
     if changed == 0:
         raise ValueError(
-            "AMARIA INFO / KashurStb channel not found. "
+            "SDTVLIVE INFO / KashurStb channel not found. "
             "Check the source playlist."
         )
 
