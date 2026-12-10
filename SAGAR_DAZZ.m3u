@@ -1,7 +1,5 @@
 #EXTM3U
 # SAGAR INFO
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Sagar878796/FANCODE/main/assets/sdtvlive.png" group-title="LIVE EVENTS" tvg-name="SDTVLIVE",SDTVLIVE
-https://df6d.short.gy/chuum
 #EXTINF:-1 tvg-name="BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f9bf351f-aab8-425f-9ec0-aca33440f11c/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",BCHL Hockey: Prince George Spruce Kings vs Coquitlam Express
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
