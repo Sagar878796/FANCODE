@@ -3,107 +3,80 @@ import requests
 import re
 from pathlib import Path
 
-# ==========================================
-# SAGAR INFO - SDTVLIVE M3U GENERATOR
-# ==========================================
+# =========================================
+# SAGAR INFO - SDTVLIVE PLAYLIST GENERATOR
+# =========================================
 
 SOURCE_URL = "https://df6d.short.gy/ccxcvm.m3u"
 
 OUTPUT_FILE = "SAGAR_DAZZ.m3u"
 
-LOGO_URL = (
-    "https://raw.githubusercontent.com/"
-    "Sagar878796/FANCODE/main/assets/sdtvlive.png"
-)
-
 HEADERS = {
     "User-Agent": "Mozilla/5.0"
 }
 
-# ==========================================
+# =========================================
 
-def set_attribute(line, key, value):
+UNWANTED_INFO = re.compile(
+    r"^\s*#\s*(Playlist Name|Developer|Telegram|"
+    r"Website|Channels Amount|Live Count|Last Update)\s*:",
+    re.IGNORECASE
+)
 
-    pattern = rf'{re.escape(key)}="[^"]*"'
+TARGET_NAMES = (
+    "SDTVLIVE",
+    "AMARIA INFO",
+    "AMAIRA INFO",
+    "KASHURSTB"
+)
 
-    replacement = f'{key}="{value}"'
 
-    if re.search(pattern, line, re.IGNORECASE):
-        return re.sub(
-            pattern,
-            replacement,
-            line,
-            count=1,
-            flags=re.IGNORECASE
-        )
+def is_target_channel(line):
 
-    return re.sub(
-        r'(#EXTINF:[^,]*)',
-        lambda m: m.group(1) + " " + replacement,
-        line,
-        count=1
+    if not line.startswith("#EXTINF:"):
+        return False
+
+    # Read display name
+    display_name = (
+        line.rsplit(",", 1)[-1].strip().upper()
+        if "," in line else ""
     )
 
-
-def update_channel(line):
-
-    # Replace old channel name
-    if (
-        "AMARIA INFO" in line.upper()
-        or "AMAIRA INFO" in line.upper()
-        or "KASHURSTB" in line.upper()
-    ):
-
-        line = set_attribute(
-            line, "tvg-name", "SDTVLIVE"
-        )
-
-        line = set_attribute(
-            line, "tvg-logo", LOGO_URL
-        )
-
-        line = set_attribute(
-            line, "group-title", "LIVE EVENTS"
-        )
-
-        if "," in line:
-            line = line.rsplit(",", 1)[0] + ",SDTVLIVE"
-
-    # Replace unwanted category names
+    # Read tvg-name
     match = re.search(
-        r'group-title="([^"]*)"',
+        r'tvg-name="([^"]*)"',
         line,
         re.IGNORECASE
     )
 
-    if match:
+    tvg_name = match.group(1).strip().upper() if match else ""
 
-        category = match.group(1).upper()
+    return (
+        display_name in TARGET_NAMES
+        or tvg_name in TARGET_NAMES
+    )
 
-        if any(word in category for word in (
-            "AMAIRA",
-            "AMARIA",
-            "AMARA"
-        )):
 
-            line = re.sub(
-                r'group-title="[^"]*"',
-                'group-title="LIVE EVENTS"',
-                line,
-                count=1,
-                flags=re.IGNORECASE
-            )
+def update_category(line):
 
-    # Also handle EXTGRP metadata
-    if line.upper().startswith("#EXTGRP:"):
+    # Update AMAIRA / AMARIA categories
+    if line.startswith("#EXTINF:"):
 
-        category = line.split(":", 1)[1].upper()
+        line = re.sub(
+            r'group-title="[^"]*(?:AMAIRA|AMARIA|AMARA)[^"]*"',
+            'group-title="LIVE EVENTS"',
+            line,
+            flags=re.IGNORECASE
+        )
 
-        if any(word in category for word in (
-            "AMAIRA",
-            "AMARIA",
-            "AMARA"
-        )):
+    # Update EXTGRP categories
+    elif line.upper().startswith("#EXTGRP:"):
+
+        if re.search(
+            r"AMAIRA|AMARIA|AMARA",
+            line,
+            re.IGNORECASE
+        ):
             line = "#EXTGRP:LIVE EVENTS"
 
     return line
@@ -111,7 +84,7 @@ def update_channel(line):
 
 def generate_playlist():
 
-    print("Downloading M3U...")
+    print("Downloading source M3U...")
 
     response = requests.get(
         SOURCE_URL,
@@ -123,10 +96,12 @@ def generate_playlist():
     response.raise_for_status()
 
     content = response.text.lstrip("\ufeff")
-
     lines = content.splitlines()
 
-    if not lines or not lines[0].strip().startswith("#EXTM3U"):
+    if not lines or not any(
+        line.strip().startswith("#EXTM3U")
+        for line in lines
+    ):
         raise ValueError("Invalid M3U playlist")
 
     result = [
@@ -134,62 +109,72 @@ def generate_playlist():
         "# SAGAR INFO"
     ]
 
-    removed = 0
-    renamed = 0
-    category_changed = 0
+    skip_channel = False
+    deleted = False
+    removed_info = 0
+    updated_categories = 0
 
-    unwanted_info = re.compile(
-        r'^\s*#\s*(Playlist Name|Developer|Telegram|'
-        r'Website|Channels Amount|Live Count|Last Update)\s*:',
-        re.IGNORECASE
-    )
+    for raw_line in lines:
 
-    for line in lines:
-
-        line = line.strip()
+        line = raw_line.strip()
 
         if not line:
             continue
 
-        # Remove duplicate M3U headers
+        # Start of a new channel entry
+        if line.startswith("#EXTINF:"):
+
+            # Previous channel block ends here
+            skip_channel = False
+
+            # Delete only the first matching channel
+            if not deleted and is_target_channel(line):
+
+                skip_channel = True
+                deleted = True
+
+                print("Deleted channel:", line.rsplit(",", 1)[-1])
+                continue
+
+            old_line = line
+            line = update_category(line)
+
+            if line != old_line:
+                updated_categories += 1
+
+            result.append(line)
+            continue
+
+        # Delete all lines belonging to target channel
+        # This includes KODIPROP, license metadata and URL
+        if skip_channel:
+            continue
+
+        # Remove original owner information
+        if UNWANTED_INFO.match(line):
+            removed_info += 1
+            continue
+
+        # Remove duplicate M3U header
         if line.startswith("#EXTM3U"):
             continue
 
-        # Remove original developer details
-        if unwanted_info.match(line):
-            removed += 1
-            continue
-
+        # Update standalone category metadata
         old_line = line
+        line = update_category(line)
 
-        # Update channel and categories
-        if line.startswith("#EXTINF:"):
-            line = update_channel(line)
-
-            if (
-                "SDTVLIVE" in line
-                and any(x in old_line.upper()
-                        for x in ("AMARIA INFO", "AMAIRA INFO", "KASHURSTB"))
-            ):
-                renamed += 1
-
-            if (
-                any(x in old_line.upper()
-                    for x in ("AMAIRA", "AMARIA", "AMARA"))
-                and 'group-title="LIVE EVENTS"' in line
-            ):
-                category_changed += 1
-
-        elif line.upper().startswith("#EXTGRP:"):
-            line = update_channel(line)
+        if line != old_line:
+            updated_categories += 1
 
         result.append(line)
 
-    if renamed == 0:
+    if not deleted:
         raise ValueError(
-            "Target channel not found: AMARIA INFO / KashurStb"
+            "Target channel not found. "
+            "No output playlist was generated."
         )
 
+    # Save final playlist
     Path(OUTPUT_FILE).write_text(
         "\n".join(result) + "\n",
         encoding="utf-8"
@@ -203,11 +188,11 @@ def generate_playlist():
     print("================================")
     print("SAGAR INFO PLAYLIST GENERATED")
     print("================================")
-    print("Renamed channels:", renamed)
-    print("Categories updated:", category_changed)
-    print("Metadata removed:", removed)
-    print("Total channels:", total_channels)
-    print("Output:", OUTPUT_FILE)
+    print("Deleted target channel: 1")
+    print("Removed owner details:", removed_info)
+    print("Updated category lines:", updated_categories)
+    print("Remaining channels:", total_channels)
+    print("Output file:", OUTPUT_FILE)
 
 
 if __name__ == "__main__":
