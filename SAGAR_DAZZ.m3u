@@ -1,299 +1,428 @@
 #EXTM3U
 # SAGAR INFO
-#EXTINF:-1 tvg-id="7801800401" tvg-name="BBS20: 24 HRS Channel [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2305/1788708712305-h" group-title="LIVE EVENTS", HINDI FHD 4.8Mbps 30M
-#HS-CID:1271698275
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live12mp.hotstar.com/out/v1/hin/1540082116_hindi_51490118/incagbsgallow-biggboss-hin-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797768244~acl=/out/v1/hin/1540082116_hindi_51490118/incagbsgallow-biggboss-hin-2026_hls_unencrypted/**~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=25.02.08.8-ut=paid-ttl=1800-type=paid-raf=1797767044-~hmac=fa46738f0842514c49526ecb8b5a3253b46f7ac81007e395023c93ba2549f561
-#EXTINF:-1 tvg-id="6516879029" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/804/1789157990804-h" group-title="LIVE EVENTS", TAMIL FHD 4.8Mbps 30M
-#HS-CID:1271698289
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/tam/1540082119_tamil_d734e26f/incagbsgallow-biggboss-tam-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797768244~acl=/out/v1/tam/1540082119_tamil_d734e26f/incagbsgallow-biggboss-tam-2026_hls_unencrypted/**~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=v2ECpJkxuJatsmDZNpqbpWL9ZlJMp22d2bV4nb9iismU-did=RsNXfa2SyxYEQ12iuHSzsdSXCTV1ypGqAGgXLZFBH0yc-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=25.06.15.5-ut=paid-ttl=1800-type=paid-raf=1797767044-~hmac=06e0caebc5d188fccd1319966f98e45d5e1548eed425ef2ec917edffb04316f7
-#EXTINF:-1 tvg-id="2098074465" tvg-name="BBS10: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6862/1794426446862-h" group-title="LIVE EVENTS", TELUGU FHD 30M
-#HS-CID:1271698292
-#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/tel/1540082122_telugu_2218ad5b/incagbsgallow-biggboss-tel-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797768244~acl=/out/v1/tel/1540082122_telugu_2218ad5b/incagbsgallow-biggboss-tel-2026_hls_unencrypted/**~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=e0HpfQhxL30MocSKSUPKk9mZpUFIlZcghUdBjgYWC36J-did=u0VucvRy0M6RZ6TGjl2XqXy8GxuOCmTIFOcnKMOcnWsS-cc=in-bl=jhs-sp=HotstarPremiumSmp-ctype=show_live-de=5-pl=androidtv-ap=26.10.02.3-ut=paid-ttl=1800-type=paid-raf=1797767044-~hmac=8d4dea309be21bfa3609c63b67f5a09735b76075dcd7e4351eca0fec84db3448
-#EXTINF:-1 tvg-id="4113290765" tvg-name="BBS13: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="LIVE EVENTS", KANNADA FHD 4.8Mbps 30M
+#EXTINF:-1 tvg-id="4803929292" tvg-name="BBS13: 24X7 Stream [Deferred] @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/5282/1788795265282-h" group-title="LIVE EVENTS", KANNADA FHD 4.8Mbps 30M
 #HS-CID:1271698294
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797768244~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=7CSYb4o5II7Ttf9fSLHmRSMAXNM2evMkF311HOwQzich-did=O3UEyMqE2yJg7POVunOuoRNBgWfCfIU2hNyCFpP8v6aU-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=25.04.25.6-ut=paid-ttl=1800-type=paid-raf=1797767044-~hmac=68daff888ff07dfb9c5e7f0c5df131fc15ed0a6a80da6bd4e48cc72abc3b1f6c
-#EXTINF:-1 tvg-id="3688962025" tvg-name="Bengaluru Strikers vs Tiigers of Kolkata @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7721/1797676737721-h" group-title="LIVE EVENTS", HINDI FHD 6Mbps 24H
-#HS-CID:1540089416
+https://live13mp.hotstar.com/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/master-ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/out/v1/kan/1540082125_kannada_eaa18dac/incagbsgallow-biggboss-kan-2026_hls_unencrypted/**~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=show_live-de=6-pl=androidtv-ap=24.09.12.1-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=2311283b47835757aa92b09bfacb5196beae570f1221d02ca2e11bb0698db2bf
+#EXTINF:-1 tvg-id="4864128100" tvg-name="Chennai Singams vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2222/1797678352222-h" group-title="LIVE EVENTS", HINDI FHD 6Mbps 24H
+#HS-CID:1540089419
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/hls/live/2123156/inallow-ispl-2026/hin/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797851829~acl=/hls/live/2123156/inallow-ispl-2026/hin/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap*~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.01.18.5-ut=paid-ttl=86400-type=free-~hmac=973d4fe3e8fa01e59faec021e49049247e33e422c9f52d9f03cd377b70010e07
-#EXTINF:-1 tvg-id="1635304108" tvg-name="Bengaluru Strikers vs Tiigers of Kolkata @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7721/1797676737721-h" group-title="LIVE EVENTS", TAMIL FHD 6Mbps 24H
-#HS-CID:1540089416
+https://live15p.hotstar.com/hls/live/2123198/inallow-ispl-2026/hin/1540089419/15mindvrm0203bc704d0b494e8ab9a85a02ef740d7c20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797869013~acl=/hls/live/2123198/inallow-ispl-2026/hin/1540089419/15mindvrm0203bc704d0b494e8ab9a85a02ef740d7c20december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=FrJcYgy7mlV7VvFXGPCnQj3YJTiPWaDDqUVHRwjUcZGM-did=1gjvPLklIRz1mPXtHNJTrXWfhvRq88AwzuSiBYYOBLGu-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=26.12.08.2-ut=paid-ttl=86400-type=free-~hmac=d6ce195338c4d593de426198824ae1a3c48aa1be7475ea377e1075fcc887b8a6
+#EXTINF:-1 tvg-id="7553614497" tvg-name="Chennai Singams vs Srinagar Ke Veer @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/2222/1797678352222-h" group-title="LIVE EVENTS", MARATHI FHD 6Mbps 24H
+#HS-CID:1540089419
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live14p.hotstar.com/hls/live/2123138/inallow-ispl-2026/tam/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797851828~acl=/hls/live/2123138/inallow-ispl-2026/tam/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap*~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.10.15.7-ut=paid-ttl=86400-type=free-~hmac=561bc2c19d766b24031907d8afd5f74eb34f9f3dcfda0575a308ff6e0881c7ce
-#EXTINF:-1 tvg-id="4736816591" tvg-name="Bengaluru Strikers vs Tiigers of Kolkata @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7721/1797676737721-h" group-title="LIVE EVENTS", MARATHI FHD 6Mbps 24H
-#HS-CID:1540089416
+https://live13p.hotstar.com/hls/live/2123066/inallow-ispl-2026/mar/1540089419/15mindvrm0203bc704d0b494e8ab9a85a02ef740d7c20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797869012~acl=/hls/live/2123066/inallow-ispl-2026/mar/1540089419/15mindvrm0203bc704d0b494e8ab9a85a02ef740d7c20december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=FrJcYgy7mlV7VvFXGPCnQj3YJTiPWaDDqUVHRwjUcZGM-did=1gjvPLklIRz1mPXtHNJTrXWfhvRq88AwzuSiBYYOBLGu-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=24.01.19.0-ut=paid-ttl=86400-type=free-~hmac=28d8044aa43673a6c177a7878e2d75840fa542f6cf73beaca747e47064ddc6de
+#EXTINF:-1 tvg-id="5582144397" tvg-name="Nottingham Forest vs Everton @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/3799/1797677413799-h" group-title="LIVE EVENTS", ENGLISH 4K 15Mbps 24H
+#HS-CID:1540089801
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e74cf5e561e543d883947e4446f70000:dd143245eb13487dbc39a93c379fc520
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089801/d61ee512a33e44d29be0c7ae1b2932a0/index.mpd?|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=e74cf5e561e543d883947e4446f70000:dd143245eb13487dbc39a93c379fc520
+#EXTINF:-1 tvg-id="5238498570" tvg-name="Nottingham Forest vs Everton @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/3799/1797677413799-h" group-title="LIVE EVENTS", ENGLISH FHD 4Mbps 24H
+#HS-CID:1540089801
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e74cf5e561e543d883947e4446f70000:dd143245eb13487dbc39a93c379fc520
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089801/cfa39a2a169546e99b5cbf2d2bec3f82/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=e74cf5e561e543d883947e4446f70000:dd143245eb13487dbc39a93c379fc520
+#EXTINF:-1 tvg-id="6153878726" tvg-name="Sunderland vs Crystal Palace @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6309/1797677886309-h" group-title="LIVE EVENTS", ENGLISH 4K 15Mbps 24H
+#HS-CID:1540089804
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e45bb499213a42e2be7f22b13f380000:90114c788cbb475998268d7b5e6970ee
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089804/f2658d1d96b6400ca32ab8b0ba0dbd31/index.mpd?|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=e45bb499213a42e2be7f22b13f380000:90114c788cbb475998268d7b5e6970ee
+#EXTINF:-1 tvg-id="1113563982" tvg-name="Sunderland vs Crystal Palace @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/6309/1797677886309-h" group-title="LIVE EVENTS", ENGLISH FHD 4Mbps 24H
+#HS-CID:1540089804
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e45bb499213a42e2be7f22b13f380000:90114c788cbb475998268d7b5e6970ee
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089804/d32cb70ab65d4e49824162631a65fe2f/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=e45bb499213a42e2be7f22b13f380000:90114c788cbb475998268d7b5e6970ee
+#EXTINF:-1 tvg-id="6267191878" tvg-name="Brighton vs Ipswich @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/9104/1797677159104-h" group-title="LIVE EVENTS", ENGLISH 4K 15Mbps 24H
+#HS-CID:1540089822
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089822/9ae1780d5e05453eba64c1d2d11d686b/index.mpd?|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTINF:-1 tvg-id="139217606" tvg-name="Brighton vs Ipswich @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/9104/1797677159104-h" group-title="LIVE EVENTS", ENGLISH FHD 4Mbps 24H
+#HS-CID:1540089822
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp1/inallow-epl-2026-27-1540089822/d8f2e121f2674631a16d96742cf12a3e/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTINF:-1 tvg-id="8977845980" tvg-name="Brighton vs Ipswich @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/9104/1797677159104-h" group-title="LIVE EVENTS", MALAYALAM FHD 4Mbps 24H
+#HS-CID:1540089822
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/","Cookie":"hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f"}
+https://live09p.hotstar.com/mp2/inallow-epl-2026-27-1540089822/2e64078bd97f414f94774171aa3976ab/index.mpd?aws.manifestfilter=video_height:0-1080|cookie=hdntl=exp=1797828007~acl=%2f*~id=c1462410e68a7b575f62aaa81324cf6a~data=hdntl~hmac=33491c6eeb947ccfa792beac7598bd59f3f9962bbcfd92949ca2a4ffded0a52f&referer=https://www.hotstar.com/&origin=https://www.hotstar.com&user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@ambanikabosda(Android/15)&drmScheme=clearkey&drmLicense=cf176cc54ec04550bde204cd2c340000:4285296385434a53a83449386573472e
+#EXTINF:-1 tvg-id="1963120022" tvg-name="Final: Aussie Mavericks Kites vs Akrixx Eagles @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/3867/1797685893867-h" group-title="LIVE EVENTS", ENGLISH FHD 6Mbps 30M
+#HS-CID:1540090043
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live15p.hotstar.com/hls/live/2123216/inallow-ispl-2026/mar/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797851829~acl=/hls/live/2123216/inallow-ispl-2026/mar/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap*~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.09.21.5-ut=paid-ttl=86400-type=free-~hmac=4b35d88ba41377ad7f15360c61885c30e63c760595e835118e426c3637877143
-#EXTINF:-1 tvg-id="4160633926" tvg-name="Bengaluru Strikers vs Tiigers of Kolkata @rtxcric" tvg-logo="https://img1.hotstarext.com/image/upload/sources/r1/cms/prod/7721/1797676737721-h" group-title="LIVE EVENTS", BHOJPURI FHD 6Mbps 24H
-#HS-CID:1540089416
+https://live14p.hotstar.com/hls/live/2123119/inallow-tennis-2026/eng/1540090043/15mindvrm016feb1afe6e074e0fab11a59a5145568a20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/hls/live/2123119/inallow-tennis-2026/eng/1540090043/15mindvrm016feb1afe6e074e0fab11a59a5145568a20december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=WHx4nYPOynmjR8nJ6PhjKQB7Vlw1tTWaFctMbF8tEZgE-did=WaioUUjP7JJG8EpNgko6i3fyj2q8NDA6WW6pCv9iFVnD-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=7-pl=androidtv-ap=26.06.19.8-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=3b6660d824f8b017185db55831a80c9c62a0ec8d1744f0535c855cbb86bde556
+#EXTINF:-1 tvg-id="1663345761" tvg-name="Bbtam Day 105 Grand Finale @rtxcric" tvg-logo="https://df6d.short.gy/churl.png" group-title="LIVE EVENTS", TAMIL FHD 7.6Mbps 30M
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 #EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
-https://live13p.hotstar.com/hls/live/2123084/inallow-ispl-2026/bho/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797851827~acl=/hls/live/2123084/inallow-ispl-2026/bho/1540089416/15mindvrm0187655e16084643cc8d0cdbe6f76d950e20december2026/master_ap*~data=ip=RterBSzZzHwDx2KQXvW5IR-userid=azX351ZaDpVN7ZT1djssoFW8w40u1MRfrxV9wXiEIzz3-did=yzWbcdosSrBbCUxgbzSZDEPFSsniMJUY2hdhWP0eRTxh-cc=in-bl=jhs-sp=HotstarBundle-ctype=sport_live-de=6-pl=androidtv-ap=25.10.05.8-ut=paid-ttl=86400-type=free-~hmac=bf8b422bfa3fee5f8ef13a877579ce19b2a1db05a62ede60543577f476c3f5b8
-#EXTINF:-1 tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Fastly Server)
+https://live14p.hotstar.com/hls/live/2116728/incagbsgallow-biggboss-tam-2026/tam/1540086086/15mindvrm013ef3d36a08c54f74890d0f1b5fbfc89820december2026/master_ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/hls/live/2116728/incagbsgallow-biggboss-tam-2026/tam/1540086086/15mindvrm013ef3d36a08c54f74890d0f1b5fbfc89820december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=HDzvDLI2aCm4hQEKUeKFMZUlGP9TyoUjq8Dzh8mTzbte-did=e8ujZuzUhAx5eLi42BvkQMaoNDpgAxDORdMKRqmJmMZS-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=7-pl=androidtv-ap=24.06.22.1-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=1d61f9d89c70f3df8dc56ca57047b8d94764d798d26cc12f50d7769496fdc3ae
+#EXTINF:-1 tvg-id="2108435500" tvg-name="Bbtel Day 105 Grand Finale @rtxcric" tvg-logo="https://df6d.short.gy/churl.png" group-title="LIVE EVENTS", TELUGU FHD 7.6Mbps 30M
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live13p.hotstar.com/hls/live/2117807/incagbsgallow-biggboss-tel-2026/tel/1540086536/15mindvrm01e15ac686647244969a85563f18333ef620december2026/master_ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/hls/live/2117807/incagbsgallow-biggboss-tel-2026/tel/1540086536/15mindvrm01e15ac686647244969a85563f18333ef620december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=OtNkvCvPkWMU7kUHvT8MBz5EAmDRhChKOH8ZP40LQoe6-did=CZB8u6jp4v3w1s0ti2d20W46T9zQW5AhLwNEtw8lBfUI-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=8-pl=androidtv-ap=26.05.15.0-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=4e463ba74ee1f420925b460d5af81ae361e0a0abcee7627e9ad01f0b2295f7de
+#EXTINF:-1 tvg-id="3629665849" tvg-name="Bbkan Day 105 A Powerful Contender Leaves @rtxcric" tvg-logo="https://df6d.short.gy/churl.png" group-title="LIVE EVENTS", KANNADA FHD 7.6Mbps 30M
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live14p.hotstar.com/hls/live/2117812/incagbsgallow-biggboss-kan-2026/kan/1540086986/15mindvrm015d90cbe3c5e54bbd905df462576a05ca20december2026/master_ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/hls/live/2117812/incagbsgallow-biggboss-kan-2026/kan/1540086986/15mindvrm015d90cbe3c5e54bbd905df462576a05ca20december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=M9SZrUNR9ml8hkdYEaOmJHbMqcHqUKTVySJlBeRKxd2F-did=edhZeavcdJ7yp3xWWYUAsXS4RRe0a752DgQiHCTAupYI-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=6-pl=androidtv-ap=26.02.25.8-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=5b50fbf79ae2dba22e6fc0296d0877cc1b37b39f21a53b837f2e87678de494a5
+#EXTINF:-1 tvg-id="8225784192" tvg-name="Bbhin Grand Finale Ye Season Kiske Naam @rtxcric" tvg-logo="https://df6d.short.gy/churl.png" group-title="LIVE EVENTS", HINDI FHD 7.6Mbps 30M
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTVLCOPT:http-extra-headers=Origin: https://www.hotstar.com
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@rtxcric(Android/15)
+https://live12p.hotstar.com/hls/live/2032554/incagbsgallow-biggboss-hin-2026/hin/1540090274/15mindvrm018d7484e0fcc74f76b9e98c2724b0071820december2026/master_ap.m3u8?a=ns&hdnea=exp=1797784438~acl=/hls/live/2032554/incagbsgallow-biggboss-hin-2026/hin/1540090274/15mindvrm018d7484e0fcc74f76b9e98c2724b0071820december2026/master_ap*~data=ip=mRELUWSu9Z53qDVvDcXl1Ktt0eLRmxQF8amAAy3IcIx7FnaKSbFMwma-userid=YmDrlDXkUZrWvENNNeYCxGrxyIxhzyaaMKjNO0DiTdwj-did=5q2cSEpHtitgoQKbF9nxFOsWZ6x3MBD9Fwg8CsdgrjBN-cc=in-bl=jhs-sp=HotstarBundle-ctype=episode-de=7-pl=androidtv-ap=24.05.19.2-ut=paid-ttl=1800-type=paid-raf=1797783238-~hmac=f105e73fe9d377399070fb05567e3c9582e79a99bc9e4fcc8d3e67d73f1e6dd2
+#EXTINF:-1 tvg-name="Bristol Bears vs Harlequin F.C. - Rugby (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b18c7615-826b-4541-956e-998c786f47bd/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Bristol Bears vs Harlequin F.C. - Rugby (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Amazon Server)
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-name="Bristol Bears vs Harlequin F.C. - Rugby (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b18c7615-826b-4541-956e-998c786f47bd/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Bristol Bears vs Harlequin F.C. - Rugby (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Cloudfront Server 1)
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-name="Bristol Bears vs Harlequin F.C. - Rugby (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b18c7615-826b-4541-956e-998c786f47bd/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Bristol Bears vs Harlequin F.C. - Rugby (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England (Cloudfront Server 2)
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-name="Bristol Bears vs Harlequin F.C. - Rugby (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b18c7615-826b-4541-956e-998c786f47bd/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Bristol Bears vs Harlequin F.C. - Rugby (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Fastly Server)
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-name="Pro Billiard Series: All Stars" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f5a00e3e-77db-4fe4-ba9c-55e3605de1de/7/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Pro Billiard Series: All Stars
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Amazon Server)
+#KODIPROP:inputstream.adaptive.license_key=4f2ff5ddcc887c84c35487e0935c8f5f:5facdc672eb528921529496ac0b78980
+https://ABKZNXSAAAAAAAAMKF6VG5NBSA4DA.ta-enf.emt-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprO7uRBhprJ_URA2pjbG91ZGZyb250AngoZmlkOjAxYTI5NDE1LTRhNTEtNzQ4MS1iYTEwLTUyYjAyMWFiMDc4YhkBOKEFoQJ4IS9wbGF5YmFjay9tL2ZneGQzanFtYnYvZmd4ZDNqcW1idlggoJ0q5yHIRzYfH6TgTjSrRCP0vNPCzN6Wl_KPPaB_dD4/PDX/5f7484331f9a4c559b08dcee023217bc/v1/dash/791992545818/imdb_ottera_amzn1_dv_live_csid_5eedb251-2714-45a7-baf4-ff836e7170e2_us-west-2_pdx_dash_h264_none_stereo/playback/m/fgxd3jqmbv/fgxd3jqmbv/cenc.mpd?aws.sessionId=5c673c3a-d7fe-44dc-865a-96c90929aa32
+#EXTINF:-1 tvg-name="Man Utd vs. Spurs (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69fa6f24-234d-4d36-b16d-4b2c11d71eb9/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Man Utd vs. Spurs (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Cloudfront Server 1)
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-name="Man Utd vs. Spurs (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69fa6f24-234d-4d36-b16d-4b2c11d71eb9/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Man Utd vs. Spurs (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes (Cloudfront Server 2)
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-name="Man Utd vs. Spurs (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69fa6f24-234d-4d36-b16d-4b2c11d71eb9/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Man Utd vs. Spurs (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-name="Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b61c9e-69b3-4748-be60-23d0d6526b42/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Fastly Server)
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-name="Man Utd vs. Spurs (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69fa6f24-234d-4d36-b16d-4b2c11d71eb9/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Man Utd vs. Spurs (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-name="Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b61c9e-69b3-4748-be60-23d0d6526b42/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Amazon Server)
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-name="Dec 20 - PTT Boca Raton Men" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.573dc872-036c-4356-b9d6-62c938a7c4c6/7/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="LIVE EVENTS",Dec 20 - PTT Boca Raton Men
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-name="Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b61c9e-69b3-4748-be60-23d0d6526b42/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Cloudfront Server 1)
+#KODIPROP:inputstream.adaptive.license_key=2c9dafe3a4f92ddf8435b53d76ec6d69:7bd868c7aa0054a9429bc6efba583bfd
+https://ABKZLCXAAAAAAAAMEOQ67PJ3E3ZA6.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO6BsBhprJ9nsA2pjbG91ZGZyb250AngoZmlkOjAxYTI5M2FiLTQ0NTUtNzA4ZS05YjQ4LWQyMDY0ZGMzOTIwNRkBOKEFoQJ4My9zcGlwcWNvdWhhL291dC92MS9iMzYwMTFiNjgyNDA0YzIyYWIyMGU3ZDFjNzg5ODY1OVggklKr-BeOZWMSSl4VIJ8C4hfHBu_5XKU5fFBSCqJ9QXQ/pdx-nitro/startover/clients/dash/manipulated-manifest-pdx-prod/enc/spipqcouha/out/v1/b36011b682404c22ab20e7d1c7898659/d44a37e0-f11c-4006-ac34-d855f32cf8e2-cenc.mpd
+#EXTINF:-1 tvg-name="Dec 20 - PTT Nashville" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3d184e2e-b87d-4b73-964e-9da29bc7c4f9/5/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="LIVE EVENTS",Dec 20 - PTT Nashville
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-name="Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b61c9e-69b3-4748-be60-23d0d6526b42/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match (Cloudfront Server 2)
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=75e8135d87d90b41272bb8e9fa85b770:97f2ffe74951b571501a4a45dafb0137
+https://ABCQ7HZAAAAAAAAMFFZLHFXZ5FDOK.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO7SVBhprJ-4VA2pjbG91ZGZyb250AngoZmlkOjAxYTI5M2ZhLTAyMDAtNzU0NC04NThlLWY4OTIwZmFiNzA0NxkBOKEFoQJ4My80dWl6d3l1eHV3L291dC92MS9jYTdjNmRkYzk4M2Q0MGYyYjA1OTM5ZWM2N2Y5MWU5ZVggUHiW2UriCmKQnKdpykif_SbgmKR3WQL6ZrxqWQjofa8/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/4uizwyuxuw/out/v1/ca7c6ddc983d40f2b05939ec67f91e9e/a4fa8ce3-aa42-4d20-a84a-67cfbde37ebb-cenc.mpd
 #EXTINF:-1 tvg-name="Dec 20 - PTT Loughborough" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69c6c912-8381-479b-abe7-252807c9298e/3/BOXART-16X9/en-US._UR1920,1080_SX624_FMpng_.png" group-title="LIVE EVENTS",Dec 20 - PTT Loughborough
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e46aa0378cb89f910e7e4c1183eb20af:01d059b2d4fc135f79847119cb678942
 https://ABDJGZQAAAAAAAAMIQJPFZMMXYMOF.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WIymAWpwcmltZXZpZGVvBBprO248BhprJ6e8A2pjbG91ZGZyb250AngoZmlkOjAxYTI5MmU3LTM5Y2MtNzMxNS1hNmNhLTMwYTUxMDhkOGEyMRkBOKEFoQJ4My9vejY1cGt0eWZ2L291dC92MS83Yzg4ZmRmNGQxYmY0MTE4YjAwY2ZkZmE4YjE5ZTA1Ylgg4aUYpIoyt-HuNl-wI3BcvMHfJPu2xu1Glu3T8cqzmv0/iad-nitro/startover/clients/dash/manipulated-manifest-iad-prod/enc/oz65pktyfv/out/v1/7c88fdf4d1bf4118b00cfdfa8b19e05b/971fa413-4ad2-40ab-8e54-0d064969a6e9-cenc.mpd
-#EXTINF:-1 tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Fastly Server)
+#EXTINF:-1 tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Fastly Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Fastly Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
-#EXTINF:-1 tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Amazon Server)
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+#EXTINF:-1 tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Amazon Server)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Amazon Server)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
-#EXTINF:-1 tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Cloudfront Server 1)
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+#EXTINF:-1 tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Cloudfront Server 1)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Cloudfront Server 1)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
-#EXTINF:-1 tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 (Cloudfront Server 2)
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+#EXTINF:-1 tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Cloudfront Server 2)" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants (Cloudfront Server 2)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:05:32 PM 20-12-2026
+#LAST_UPDATE:10:32 PM 20-12-2026
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:5
+#LIVE_COUNT:7
 #UPCOMING_COUNT:0
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
+#EXTINF:-1 tvg-id="B0HW6NSXFY" tvg-name="Bristol Bears vs Harlequin F.C. - Rugby" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.b18c7615-826b-4541-956e-998c786f47bd/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Bristol Bears vs Harlequin F.C. - Rugby
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSVKV3VK" tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
+#EXTINF:-1 tvg-id="B0HW7HBC3C" tvg-name="Man Utd vs. Spurs" tvg-logo="https://images-na.ssl-images-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.69fa6f24-234d-4d36-b16d-4b2c11d71eb9/2/BOXART-16X9/en-US/1920x1080._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMpng_.png" group-title="LIVE EVENTS",Man Utd vs. Spurs
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSN2YYHB" tvg-name="Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.12b61c9e-69b3-4748-be60-23d0d6526b42/1/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",Cricket-BBL 2026-27: Scorchers vs Hurricanes - 7th Match
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-id="B0HWZRF5LT" tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 PM 20-12-2026
+#LAST_UPDATE:10:32 PM 20-12-2026
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
-#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="LIVE EVENTS",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+#EXTINF:-1 tvg-id="B0HWZRF5LT" tvg-name="International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f1b20d6e-cb60-4b7d-8877-ca223fc1f4ce/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="LIVE EVENTS",International League T20 2026 - Final - Abu Dhabi Knight Riders  vs Gulf Giants
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
-#EXTINF:-1 tvg-id="B0HSVKV3VK" tvg-name="Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fe47b36d-436d-4fb1-af3b-9e5efc5cd004/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="LIVE EVENTS",Big Bash League 2026-27 - 7th Match - Perth Scorchers vs Hobart Hurricanes
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="LIVE EVENTS",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-20 05:07:32 PM (BD Time)
-#  Live Channels Count: 50
+#  Last Updated: 2026-12-20 10:37:31 PM (BD Time)
+#  Live Channels Count: 71
 #=================================
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - WILLOW FHD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - STARZPLAY FHD
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - TNT SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - FANCODE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - SonyLiv (Asia)
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - TEN CRICKET FHD
-https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - T SPORTS HD
-https://spchx.bondsplive.site/167590/logosp.webp
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - T SPORTS HD
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND-U19%20vs%20SL-U19.jpg" group-title="LIVE EVENTS", IND-U19 vs SL-U19 - HD SERVER
-https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - WILLOW ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - ZEE5 HINDI FHD
+https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - TAMASHA FHD
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - SandBrix HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - UNITE8 HIN HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="LIVE EVENTS", ILT20 vs ILT20 - UNITE SPORTS (IND)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al-Kholood.jpg" group-title="LIVE EVENTS", Al-Nassr vs Al-Kholood - FOX DEPORTES FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - SKY CRICKET FHD
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - TAPMAD FHD
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - A SPORTS HD
-https://live.msnetworks.net/a-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="LIVE EVENTS", SA vs ENG - SD SERVER
-http://193.47.62.44/hls/KKKKA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SCO%20vs%20HUR.jpg" group-title="LIVE EVENTS", SCO vs HUR - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al-Kholood.jpg" group-title="LIVE EVENTS", Al-Nassr vs Al-Kholood - FOX SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SCO%20vs%20HUR.jpg" group-title="LIVE EVENTS", SCO vs HUR - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al-Kholood.jpg" group-title="LIVE EVENTS", Al-Nassr vs Al-Kholood - DAZN DE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SCO%20vs%20HUR.jpg" group-title="LIVE EVENTS", SCO vs HUR - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SCO%20vs%20HUR.jpg" group-title="LIVE EVENTS", SCO vs HUR - SandBrix HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SCO%20vs%20HUR.jpg" group-title="LIVE EVENTS", SCO vs HUR - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aberdeen%20vs%20Celtic.jpg" group-title="LIVE EVENTS", Aberdeen vs Celtic - Link 1
-https://no_link.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Charlton%20vs%20Arsenal.jpg" group-title="LIVE EVENTS", Charlton vs Arsenal - Link 1
-https://no_link.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fiorentina%20vs%20Bologna.jpg" group-title="LIVE EVENTS", Fiorentina vs Bologna - Link 1
-https://no_link.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fiorentina%20vs%20Bologna.jpg" group-title="LIVE EVENTS", Fiorentina vs Bologna - beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gar4khwutu/out/v1/3daea7445d444de69b1b5e2fa9216a11/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al-Kholood.jpg" group-title="LIVE EVENTS", Al-Nassr vs Al-Kholood - SD SERVER
+http://193.47.62.50/hls/K444AA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Nassr%20vs%20Al-Kholood.jpg" group-title="LIVE EVENTS", Al-Nassr vs Al-Kholood - DAZN DE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Gen%C3%A7lerbirli%C4%9Fi%20vs%20%C3%87orum.jpg" group-title="LIVE EVENTS", Gençlerbirliği vs Çorum - SD SERVER
-http://193.47.62.50/hls/QNNNA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="LIVE EVENTS", ISL vs ISL - SonyLiv (ENG)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/Footlive1712/ENG/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="LIVE EVENTS", ISL vs ISL - SonyLiv (HIN)
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Footlive1712/HIN/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="LIVE EVENTS", ISL vs ISL - SD SERVER
-http://193.47.62.59/hls/VEEEQQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20City%20vs%20Everton.jpg" group-title="LIVE EVENTS", Man City vs Everton - Link 1
-https://no_link.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NEC%20vs%20ADO.jpg" group-title="LIVE EVENTS", NEC vs ADO - Link 1
-https://no_link.m3u8
+#KODIPROP:inputstream.adaptive.license_key=b581d1e0e7b78b1e7d752fb5ba9371f9:4438d629e3aeef1ba1a3527983e45808
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gar4khwutu/out/v1/3daea7445d444de69b1b5e2fa9216a11/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Alav%C3%A9s%20vs%20Elche.jpg" group-title="LIVE EVENTS", Alavés vs Elche - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Andorra%20vs%20C%C3%A1diz.jpg" group-title="LIVE EVENTS", Andorra vs Cádiz - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - FUBO SPORTS ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - SKY SPORT PL FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - SKY SPORTS EPL
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - HD SERVER
+https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - HD SERVER
+https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arsenal%20vs%20Man%20Utd.jpg" group-title="LIVE EVENTS", Arsenal vs Man Utd - SD SERVER
+http://193.47.62.55/hls/UCCCa.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Be%C5%9Fikta%C5%9F%20vs%20Rizespor.jpg" group-title="LIVE EVENTS", Beşiktaş vs Rizespor - beIN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Be%C5%9Fikta%C5%9F%20vs%20Rizespor.jpg" group-title="LIVE EVENTS", Beşiktaş vs Rizespor - SD SERVER
+http://193.47.62.50/hls/K444A.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - DAZN Multi Commentary
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dce06d1e279162e99b8a2ee2c81dc5ec:a92cfbddedeb35ae7cac473849bc06dd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bvizczf2b9/out/v1/4cf4dcc2bff247d3903ecde40ece12e7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - PREMIER SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - beIN ENGLISH FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - ESPN DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - ESPN DEPORTES HD
+https://chatgpt.hereisman.net/playlist/63029/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta vs Atlético Madrid - SD SERVER
+http://193.47.62.50/hls/VYYYAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Freiburg%20vs%20Stuttgart.jpg" group-title="LIVE EVENTS", Freiburg vs Stuttgart - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c2596f01f2561c0c65baa128e0b8a0d5:0d4fbd8f24ecf04cebcb2d193fb6f6b6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Freiburg%20vs%20Stuttgart.jpg" group-title="LIVE EVENTS", Freiburg vs Stuttgart - HD SERVER
+https://chatgpt.hereisman.net/playlist/63030/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Freiburg%20vs%20Stuttgart.jpg" group-title="LIVE EVENTS", Freiburg vs Stuttgart - SD SERVER
+http://193.47.62.50/hls/RPPPAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GA%20Eagles%20vs%20Ajax.jpg" group-title="LIVE EVENTS", GA Eagles vs Ajax - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GA%20Eagles%20vs%20Ajax.jpg" group-title="LIVE EVENTS", GA Eagles vs Ajax - D SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GA%20Eagles%20vs%20Ajax.jpg" group-title="LIVE EVENTS", GA Eagles vs Ajax - SD SERVER
+http://193.47.62.50/hls/VYYYAAAAQQQQ.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Genoa%20vs%20Udinese.jpg" group-title="LIVE EVENTS", Genoa vs Udinese - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Getafe%20vs%20Levante.jpg" group-title="LIVE EVENTS", Getafe vs Levante - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20Utd%20vs%20Tottenham.jpg" group-title="LIVE EVENTS", Man Utd vs Tottenham - PARAMOUNT+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f6b987f0dc89896f488c593b20e70e67:5b11e253c0df0e4a8270a6bda65586ba
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bl1wrssiwd/out/v1/15fd8a37840a412e8c333f8c6a41f7b5/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20Utd%20vs%20Tottenham.jpg" group-title="LIVE EVENTS", Man Utd vs Tottenham - CBS SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Man%20Utd%20vs%20Tottenham.jpg" group-title="LIVE EVENTS", Man Utd vs Tottenham - SD SERVER
+http://193.47.62.50/hls/RPPPAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nacional%20vs%20Moreirense.jpg" group-title="LIVE EVENTS", Nacional vs Moreirense - SD SERVER
+http://193.47.62.50/hls/VYYYAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Heart.jpg" group-title="LIVE EVENTS", Rangers vs Heart - PARAMOUNT+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7e01f576f80e72908ebcbe068acfedb0:6c724ad18cc8cf74e2e88cb0148cefa1
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c9nladgfvk/out/v1/cf68f506c0b64c0bb87752e34e0731d8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Heart.jpg" group-title="LIVE EVENTS", Rangers vs Heart - beIN ENGLISH FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Rangers%20vs%20Heart.jpg" group-title="LIVE EVENTS", Rangers vs Heart - SD SERVER
+http://193.47.62.55/hls/MRRRRAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sporting%20vs%20Legan%C3%A9.jpg" group-title="LIVE EVENTS", Sporting vs Legané - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tenerife%20vs%20Oviedo.jpg" group-title="LIVE EVENTS", Tenerife vs Oviedo - LaLiga Hypermotion
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Union%20Berlin%20vs%20Hoffenheim.jpg" group-title="LIVE EVENTS", Union Berlin vs Hoffenheim - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ba6a968fc6aacd4f36a43bd41bfce64f:b79e56529de9dc37bfbee88ca5537487
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pprqqyvm7w/out/v1/4c6588c96eb04d15b089daa6efc16c15/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Union%20Berlin%20vs%20Hoffenheim.jpg" group-title="LIVE EVENTS", Union Berlin vs Hoffenheim - HD SERVER
+https://chatgpt.hereisman.net/playlist/63041/load-playlist-multi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Union%20Berlin%20vs%20Hoffenheim.jpg" group-title="LIVE EVENTS", Union Berlin vs Hoffenheim - SD SERVER
+http://193.47.62.50/hls/K444AAAAAQQQ.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="LIVE EVENTS", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
@@ -304,53 +433,63 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="LIVE EVENTS", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - WILLOW - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SC%20Freiburg%20Vs%20VfB%20Stuttgart.jpg" group-title="LIVE EVENTS", SC Freiburg Vs VfB Stuttgart - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_key=c2596f01f2561c0c65baa128e0b8a0d5:0d4fbd8f24ecf04cebcb2d193fb6f6b6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/i7e169yryf/out/v1/28c33006c7f54a87ac193aaeb2a09664/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=589475545783934873ac85d5c8ab1ffe:f68703356c721c9217ca38783fe6cb15
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - EUROSPORT HD
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="LIVE EVENTS", South Africa Vs England - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20Vs%20Hobart%20Hurricanes.jpg" group-title="LIVE EVENTS", Perth Scorchers Vs Hobart Hurricanes - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - WILLOW - ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20Vs%20Hobart%20Hurricanes.jpg" group-title="LIVE EVENTS", Perth Scorchers Vs Hobart Hurricanes - WILLOW - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20Vs%20Hobart%20Hurricanes.jpg" group-title="LIVE EVENTS", Perth Scorchers Vs Hobart Hurricanes - TEN SPORTS HD
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - ZEE5 HINDI - AQ
+https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-201226_HIN/master.m3u8?hdntl=exp=1797864564~acl=%2f*~id=GTX-780s_0-1-6z51111264_bot_e150a85711e9a4028141f97a2ff1~data=hdntl,2109038,ILT20S5-M01-201226,HIN,a7ead6a2bce5071594f64474c431b8e8024ba51b019ffceac0f32372bf22d2aa~hmac=35eb1ce6c7eaf3cacca997537070d8658f2fbd1b571b2427b1158d01b07cbd31
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20Vs%20Hobart%20Hurricanes.jpg" group-title="LIVE EVENTS", Perth Scorchers Vs Hobart Hurricanes - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Scorchers%20Vs%20Hobart%20Hurricanes.jpg" group-title="LIVE EVENTS", Perth Scorchers Vs Hobart Hurricanes - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - WILLOW - AQ
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="LIVE EVENTS", ILT T20 Vs ILT T20 - UNITE8 SPORTS - IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/CD%20Tenerife%20Vs%20Real%20Oviedo.jpg" group-title="LIVE EVENTS", CD Tenerife Vs Real Oviedo - CRICFy LIVE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20Vigo%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta Vigo Vs Atlético Madrid - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=563b5df93bdb2a73ca41413f818274ae:695228e4ce30976ad11444800472f3ea
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - SonyLiv
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797797649~acl=/*~id=77368822778234091303874676739049~hmac=75507f97501e95c10f1ce1ae5a2430d93f0e54955d0298117de141d8ad96a257
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - TEN CRICKET - AQ
-https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg" group-title="LIVE EVENTS", Asia Cup Vs Asia Cup - HD
-https://dai.google.com/linear/hls/event/_wNibTTjRKGbTJkQbT7_mQ/master.m3u8
+#KODIPROP:inputstream.adaptive.license_key=dce06d1e279162e99b8a2ee2c81dc5ec:a92cfbddedeb35ae7cac473849bc06dd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bvizczf2b9/out/v1/4cf4dcc2bff247d3903ecde40ece12e7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20Vigo%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta Vigo Vs Atlético Madrid - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20Vigo%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta Vigo Vs Atlético Madrid - beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20Vigo%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta Vigo Vs Atlético Madrid - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celta%20Vigo%20Vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="LIVE EVENTS", Celta Vigo Vs Atlético Madrid - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Go%20Ahead%20Eagles%20Vs%20AFC%20Ajax.jpg" group-title="LIVE EVENTS", Go Ahead Eagles Vs AFC Ajax - SportDigital Fussball
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Go%20Ahead%20Eagles%20Vs%20AFC%20Ajax.jpg" group-title="LIVE EVENTS", Go Ahead Eagles Vs AFC Ajax - D SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Be%C5%9Fikta%C5%9F%20JK%20Vs%20%C3%87aykur%20Rizespor.jpg" group-title="LIVE EVENTS", Beşiktaş JK Vs Çaykur Rizespor - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
