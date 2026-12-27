@@ -81,51 +81,57 @@ https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d
 #EXTINF:-1 tvg-id="rtxcric-end" tvg-name="Announcement - @rtxcric" tvg-logo="https://yourimageshare.com/ib/XvkfANFzWs.png" group-title="LIVE EVENTS",IND vs SL New M3U Playlist - Join @rtxcric
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8?rtx=end
 #PLAYLIST:Prime Video Free Sports
-#LAST_UPDATE:11:24 AM 27-12-2026
+#LAST_UPDATE:10:18 PM 27-12-2026
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
 #UPCOMING_COUNT:0
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:11:24 AM 27-12-2026
+#LAST_UPDATE:10:17 PM 27-12-2026
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 #=================================
 #  Developed by: Monirul Islam
 #  Telegram channel : https://t.me/sm_iptv_bd
-#  Last Updated: 2026-12-27 06:36:48 PM (BD Time)
-#  Live Channels Count: 14
+#  Last Updated: 2026-12-28 03:36:46 AM (BD Time)
+#  Live Channels Count: 40
 #=================================
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20United%20vs%20Central%20Coast%20Mariners.jpg" group-title="LIVE EVENTS", Adelaide United vs Central Coast Mariners - TNT SPORTS
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Adelaide%20United%20vs%20Central%20Coast%20Mariners.jpg" group-title="LIVE EVENTS", Adelaide United vs Central Coast Mariners - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel6.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="LIVE EVENTS", Modena vs Palermo - SERIE BKT AQ
+#KODIPROP:inputstream.adaptive.license_key=455a61cc109f31cf9883b2a194e30d6c:f423d74013f83b7ec5701fa28a553dfa
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fjwdgrkh01/out/v1/773c83fa495d4ea8bb8fe0b14b4abbe5/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - TSN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="LIVE EVENTS", Modena vs Palermo - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel13.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Modena%20vs%20Palermo.jpg" group-title="LIVE EVENTS", Modena vs Palermo - SD STREAM
-http://193.47.62.44/hls/LTTTAAAA.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="LIVE EVENTS", Heart of Midlothian vs Hibernian - BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="LIVE EVENTS", Heart of Midlothian vs Hibernian - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - SKY
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="LIVE EVENTS", Heart of Midlothian vs Hibernian - SM IPTV Live
-http://193.47.62.59/hls/LTTTAAAAAAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="LIVE EVENTS", Heart of Midlothian vs Hibernian - HD SERVER
-https://live1080.nyxelledgepipeline.com/live/channel9.flv
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Heart%20of%20Midlothian%20vs%20Hibernian.jpg" group-title="LIVE EVENTS", Heart of Midlothian vs Hibernian - SD STREAM
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798375697-0-0-7d202be03f4b7fbd30a1db5d18c2b665&token=94fec84b75be40b8&device=4&platform=rrty
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/RSC%20Anderlecht%20vs%20Sint-Truidense%20VV.jpg" group-title="LIVE EVENTS", RSC Anderlecht vs Sint-Truidense VV - SM IPTV Live
-http://193.47.62.44/hls/LTTTAAAAAAQQ.m3u8
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - HD SERVER
+https://chatgpt.hereisman.net/playlist/63486/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - SM IPTV Live
+https:\/\/chatgpt.hereisman.net\/playlist\/63475\/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - SM IPTV NFL HD
+https://chatgpt.hereisman.net/playlist/63486/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - SERVER 1 HD [USA]
+https://chatgpt.hereisman.net/playlist/63475/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - SERVER 2 HD [USA]
+https://chatgpt.hereisman.net/playlist/63476/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Baltimore%20Ravens%20vs%20Cleveland%20Browns.jpg" group-title="LIVE EVENTS", Baltimore Ravens vs Cleveland Browns - LOW QUALITY
+http://193.47.62.55/hls/KIKIKIAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="LIVE EVENTS", Darts vs Darts - DAZN SPORTS (EN)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7fdd29f8f7954753a4d2886c4c5be030:c78cc8902adc14fc37d3d4a6b5f2e049
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="LIVE EVENTS", Darts vs Darts - DAZN SPORTS (DE)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=45cd54f7358ce3aa7da641ad4f5b506a:6dccb05db63eb00439c3f316c10aac4a
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="LIVE EVENTS", Darts vs Darts - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
@@ -136,3 +142,67 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Darts%20vs%20Darts.jpg" group-title="LIVE EVENTS", Darts vs Darts - SD STREAM
 http://193.47.62.41/hls/EEEEAAAAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Munster%20vs%20Leinster%20Rugby.jpg" group-title="LIVE EVENTS", Munster vs Leinster Rugby - PREMIER
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e4677fbd9c686c673b7373d64b127686:a1ea2be4b249c53c0b36ccf03f5f8b74
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SPORTNET FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=451d417e2c3e09bfb36aeb56c99760f2:759d401cca37d7fdbde2916e618c412f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SM IPTV Live
+https:\/\/chatgpt.hereisman.net\/playlist\/63495\/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SPORTCAST - AQ
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3be918b5-aee9-4975-85e0-43155c4f828f/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - HD SERVER
+https://chatgpt.hereisman.net/playlist/63495/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SERVER 1 HD
+https://chatgpt.hereisman.net/playlist/63496/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Blackhawks%20vs%20Philadelphia%20Flyers.jpg" group-title="LIVE EVENTS", Chicago Blackhawks vs Philadelphia Flyers - SERVER 2 HD
+https://chatgpt.hereisman.net/playlist/63495/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="LIVE EVENTS", Houston Rockets vs Oklahoma City Thunder - SM IPTV Live
+https:\/\/chatgpt.hereisman.net\/playlist\/63502\/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="LIVE EVENTS", Houston Rockets vs Oklahoma City Thunder - AQ
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd6425-1277-432e-946f-9e802dc4150b/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="LIVE EVENTS", Houston Rockets vs Oklahoma City Thunder - HD SERVER
+https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=5966123b13ac788d3bf3c90e2edf3c7a&wsABSTime=1798439687
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20vs%20Oklahoma%20City%20Thunder.jpg" group-title="LIVE EVENTS", Houston Rockets vs Oklahoma City Thunder - SD STREAM
+http://193.47.62.44/hls/LZZZ.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20Sweden%20U20.jpg" group-title="LIVE EVENTS", Slovakia U20 vs Sweden U20 - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Slovakia%20U20%20vs%20Sweden%20U20.jpg" group-title="LIVE EVENTS", Slovakia U20 vs Sweden U20 - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Las%20Vegas%20Raiders%20vs%20Tennessee%20Titans.jpg" group-title="LIVE EVENTS", Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Las%20Vegas%20Raiders%20vs%20Tennessee%20Titans.jpg" group-title="LIVE EVENTS", Las Vegas Raiders vs Tennessee Titans - SM IPTV Live
+https://chatgpt.hereisman.net/playlist/63501/load-playlist?
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Las%20Vegas%20Raiders%20vs%20Tennessee%20Titans.jpg" group-title="LIVE EVENTS", Las Vegas Raiders vs Tennessee Titans - HD SERVER
+https://chatgpt.hereisman.net/playlist/63501/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Las%20Vegas%20Raiders%20vs%20Tennessee%20Titans.jpg" group-title="LIVE EVENTS", Las Vegas Raiders vs Tennessee Titans - HD SERVER 2
+https://pl.playlist6.space/playlist/63501/simplefuturetower92/caxi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20vs%20San%20Francisco%2049ers.jpg" group-title="LIVE EVENTS", Kansas City Chiefs vs San Francisco 49ers - CBS STATION FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20vs%20San%20Francisco%2049ers.jpg" group-title="LIVE EVENTS", Kansas City Chiefs vs San Francisco 49ers - SM IPTV Live
+https:\/\/chatgpt.hereisman.net\/playlist\/63500\/load-playlist
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20vs%20San%20Francisco%2049ers.jpg" group-title="LIVE EVENTS", Kansas City Chiefs vs San Francisco 49ers - SERVER 2 HD
+https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20vs%20San%20Francisco%2049ers.jpg" group-title="LIVE EVENTS", Kansas City Chiefs vs San Francisco 49ers - SERVER 3 HD
+https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20vs%20San%20Francisco%2049ers.jpg" group-title="LIVE EVENTS", Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
+http://193.47.62.55/hls/KIKIKIAAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/St.%20Louis%20Blues%20vs%20New%20York%20Rangers.jpg" group-title="LIVE EVENTS", St. Louis Blues vs New York Rangers - SPORTCAST - AQ
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/St.%20Louis%20Blues%20vs%20New%20York%20Rangers.jpg" group-title="LIVE EVENTS", St. Louis Blues vs New York Rangers - HD SERVER
+https://chatgpt.hereisman.net/playlist/63505/load-playlist
