@@ -1,13 +1,9 @@
 #EXTM3U
 # SAGAR INFO
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="LIVE EVENTS", D3 T20 vs D3 T20 - T SPORTS HD
-http://103.209.196.22:84/feed1001/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="LIVE EVENTS", D3 T20 vs D3 T20 - T SPORTS SD
-http://80.97.161.64/r/d3/master.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ettifaq%20vs%20Al-Fayha.jpg" group-title="LIVE EVENTS", Al-Ettifaq vs Al-Fayha - SD SERVER
-http://193.47.62.41/hls/F777AAAQAQQQ.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Ettifaq%20vs%20Al-Fayha.jpg" group-title="LIVE EVENTS", Al-Ettifaq vs Al-Fayha - HD SERVER
-https://pull.niues.live/live/stream-327159_lsd.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cavaliers%20vs%20Clipper.jpg" group-title="LIVE EVENTS", Cavaliers vs Clipper - HD SERVER
+https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cavaliers%20vs%20Clipper.jpg" group-title="LIVE EVENTS", Cavaliers vs Clipper - LOW QUALITY
+http://193.47.62.59/hls/SBBBA.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="LIVE EVENTS", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
@@ -18,3 +14,27 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="LIVE EVENTS", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hawks%20vs%20Buck.jpg" group-title="LIVE EVENTS", Hawks vs Buck - HD SERVER
+https://chatgpt.hereisman.net/playlist/63768/load-playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hawks%20vs%20Buck.jpg" group-title="LIVE EVENTS", Hawks vs Buck - NBA LIVE
+https://chatgpt.hereisman.net/playlist/63777/load-playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hawks%20vs%20Buck.jpg" group-title="LIVE EVENTS", Hawks vs Buck - HD QUALITY
+https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hawks%20vs%20Buck.jpg" group-title="LIVE EVENTS", Hawks vs Buck - LOW QUALITY
+http://193.47.62.50/hls/SBBB.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kings%20vs%20Net.jpg" group-title="LIVE EVENTS", Kings vs Net - Link 1
+https://no.link
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ole%20Miss%20vs%20USC.jpg" group-title="LIVE EVENTS", Ole Miss vs USC - ESPN DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pacers%20vs%20Magic.jpg" group-title="LIVE EVENTS", Pacers vs Magic - HD SERVER
+https://chatgpt.hereisman.net/playlist/63774/load-playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pacers%20vs%20Magic.jpg" group-title="LIVE EVENTS", Pacers vs Magic - HD QUALITY
+https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pacers%20vs%20Magic.jpg" group-title="LIVE EVENTS", Pacers vs Magic - LOW QUALITY
+http://193.47.62.44/hls/SBBBAA.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Timberwolves%20vs%20Nugget.jpg" group-title="LIVE EVENTS", Timberwolves vs Nugget - HD SERVER
+https://live-ng.kinescopecdn.net/37ffcf2c-193d-45c9-ae13-976b3784b51b/master.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Timberwolves%20vs%20Nugget.jpg" group-title="LIVE EVENTS", Timberwolves vs Nugget - LOW QUALITY
+http://193.47.62.41/hls/SBBBAAA.m3u8
